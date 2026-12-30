@@ -1,0 +1,92 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background-color: white;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #cccccc;
+}
+
+h2, h3 {
+    color: #243b64;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: #2456a6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163b78;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #243b64;
+    color: white;
+}
+
+a {
+    color: #2456a6;
+    text-decoration: none;
+}
+
+/* Manager approval buttons */
+
+button[name="status"][value="Approved"] {
+    background-color: #198754;
+}
+
+button[name="status"][value="Approved"]:hover {
+    background-color: #146c43;
+}
+
+button[name="status"][value="Rejected"] {
+    background-color: #dc3545;
+}
+
+button[name="status"][value="Rejected"]:hover {
+    background-color: #bb2d3b;
+}
+
+/* Manager comment field */
+
+td input {
+    width: 90%;
+    box-sizing: border-box;
+}

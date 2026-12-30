@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Employee Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Employee Dashboard</h2>
+
+        <p>Welcome, {{ username }}!</p>
+
+        <a href="/logout">Logout</a>
+
+        <hr>
+
+        <h3>Submit Your Request</h3>
+
+        <form action="/submit" method="POST">
+
+            <label>Request Title</label>
+
+            <input type="text"
+                   name="title"
+                   placeholder="Enter request title"
+                   required>
+
+            <label>Request Description</label>
+
+            <textarea name="description"
+                      placeholder="Enter your request details"
+                      required></textarea>
+
+            <button type="submit">
+                Submit Request
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h3>My Requests</h3>
+
+        <table>
+
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Status</th>
+            </tr>
+
+            {% for item in requests %}
+
+            <tr>
+                <td>{{ item['id'] }}</td>
+                <td>{{ item['title'] }}</td>
+                <td>{{ item['description'] }}</td>
+                <td>{{ item['status'] }}</td>
+            </tr>
+
+            {% else %}
+
+            <tr>
+                <td colspan="4">
+                    No requests submitted yet.
+                </td>
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</body>
+</html>
